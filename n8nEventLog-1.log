@@ -1,0 +1,2 @@
+{"__type":"$$EventMessageAudit","id":"ef8f03cf-b4df-4d6a-a797-ba613323b7c6","ts":"2025-11-06T20:39:44.155-05:00","eventName":"n8n.audit.user.login.success","message":"n8n.audit.user.login.success","payload":{"userId":"c5a9ba0e-d52c-489f-87b7-1654860e63c0","_email":"keurtbitsiatsi72@gmail.com","_firstName":"Keurt Albert","_lastName":"BITSIATSI EKOMI","globalRole":"global:owner","authenticationMethod":"email"}}
+{"__type":"$$EventMessageConfirm","confirm":"ef8f03cf-b4df-4d6a-a797-ba613323b7c6","ts":"2025-11-06T20:39:44.156-05:00","source":{"id":"0","name":"eventBus"}}
